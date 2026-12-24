@@ -1,0 +1,295 @@
+{
+  "wa": "919142053259",
+  "items": [
+    {
+      "name": "Ape Pirate",
+      "price": 69,
+      "img": "ape_pirate.png"
+    },
+    {
+      "name": "Archer's Tribe",
+      "price": 109,
+      "img": "archers_tribe.png"
+    },
+    {
+      "name": "Arrows",
+      "price": 69,
+      "img": "arrows.png"
+    },
+    {
+      "name": "Fortify",
+      "price": 79,
+      "img": "fortify.png"
+    },
+    {
+      "name": "Warrior",
+      "price": 69,
+      "img": "warrior.png"
+    },
+    {
+      "name": "Fan Dancer",
+      "price": 69,
+      "img": "fan_dancer.png"
+    },
+    {
+      "name": "Giant Growth",
+      "price": 69,
+      "img": "giant_growth.png"
+    },
+    {
+      "name": "Golem",
+      "price": 69,
+      "img": "golem.png"
+    },
+    {
+      "name": "Skeletons Swarm",
+      "price": 69,
+      "img": "skeletons_swarm.png"
+    },
+    {
+      "name": "Skeletons",
+      "price": 69,
+      "img": "skeletons.png"
+    },
+    {
+      "name": "Nature Heal",
+      "price": 69,
+      "img": "nature_heal.png"
+    },
+    {
+      "name": "Poison",
+      "price": 69,
+      "img": "poison.png"
+    },
+    {
+      "name": "Bomb",
+      "price": 69,
+      "img": "bomb.png"
+    },
+    {
+      "name": "Skeletons Legion",
+      "price": 69,
+      "img": "skeletons_legion.png"
+    },
+    {
+      "name": "Triplets",
+      "price": 69,
+      "img": "triplets.png"
+    },
+    {
+      "name": "Executioner",
+      "price": 129,
+      "img": "executioner.png"
+    },
+    {
+      "name": "Blizzard",
+      "price": 109,
+      "img": "blizzard.png"
+    },
+    {
+      "name": "Cannon Shot",
+      "price": 299,
+      "img": "cannon_shot.png"
+    },
+    {
+      "name": "Catapult",
+      "price": 129,
+      "img": "catapult.png"
+    },
+    {
+      "name": "Dryad",
+      "price": 129,
+      "img": "dryad.png"
+    },
+    {
+      "name": "Meteor",
+      "price": 119,
+      "img": "meteor.png"
+    },
+    {
+      "name": "Inferno",
+      "price": 129,
+      "img": "inferno.png"
+    },
+    {
+      "name": "Gust of Wind",
+      "price": 139,
+      "img": "gust_of_wind.png"
+    },
+    {
+      "name": "Ice Golem",
+      "price": 259,
+      "img": "ice_golem.png"
+    },
+    {
+      "name": "Rage",
+      "price": 129,
+      "img": "rage.png"
+    },
+    {
+      "name": "Magician",
+      "price": 119,
+      "img": "magician.png"
+    },
+    {
+      "name": "Mud Elemental",
+      "price": 349,
+      "img": "mud_elemental.png"
+    },
+    {
+      "name": "Orc Warrior",
+      "price": 99,
+      "img": "orc_warrior.png"
+    },
+    {
+      "name": "Orcs Horde",
+      "price": 349,
+      "img": "orcs_horde.png"
+    },
+    {
+      "name": "Stone Statue",
+      "price": 69,
+      "img": "stone_statue.png"
+    },
+    {
+      "name": "Spiked Statue",
+      "price": 659,
+      "img": "spiked_statue.png"
+    },
+    {
+      "name": "Siege Ballista",
+      "price": 129,
+      "img": "siege_ballista.png"
+    },
+    {
+      "name": "Lightning",
+      "price": 199,
+      "img": "lightning.png"
+    },
+    {
+      "name": "Hollow Knight",
+      "price": 519,
+      "img": "hollow_knight.png"
+    },
+    {
+      "name": "Shaman",
+      "price": 639,
+      "img": "shaman.png"
+    },
+    {
+      "name": "Archer Queen",
+      "price": 349,
+      "img": "archer_queen.png"
+    },
+    {
+      "name": "Angel",
+      "price": 379,
+      "img": "angel.png"
+    },
+    {
+      "name": "Demon",
+      "price": 589,
+      "img": "demon.png"
+    },
+    {
+      "name": "Fire Elemental",
+      "price": 619,
+      "img": "fire_elemental.png"
+    },
+    {
+      "name": "Genie Lamp",
+      "price": 199,
+      "img": "genie_lamp.png"
+    },
+    {
+      "name": "Mage",
+      "price": 3029,
+      "img": "mage.png"
+    },
+    {
+      "name": "Mana Ritual",
+      "price": 749,
+      "img": "mana_ritual.png"
+    },
+    {
+      "name": "Black Knight",
+      "price": 379,
+      "img": "black_knight.png"
+    },
+    {
+      "name": "Metamorph",
+      "price": 469,
+      "img": "metamorph.png"
+    },
+    {
+      "name": "Skull King",
+      "price": 149,
+      "img": "skull_king.png"
+    },
+    {
+      "name": "Spectre",
+      "price": 639,
+      "img": "spectre.png"
+    },
+    {
+      "name": "Reaper",
+      "price": 179,
+      "img": "reaper.png"
+    },
+    {
+      "name": "Resurrection",
+      "price": 139,
+      "img": "resurrection.png"
+    },
+    {
+      "name": "Shock",
+      "price": 129,
+      "img": "shock.png"
+    },
+    {
+      "name": "Standard Bearer",
+      "price": 229,
+      "img": "standard_bearer.png"
+    },
+    {
+      "name": "Unchained Demon",
+      "price": 3349,
+      "img": "unchained_demon.png"
+    },
+    {
+      "name": "Wraith",
+      "price": 219,
+      "img": "wraith.png"
+    },
+    {
+      "name": "Dragon",
+      "price": 7689,
+      "img": "dragon.png"
+    },
+    {
+      "name": "Storm Elemental",
+      "price": 2699,
+      "img": "storm_elemental.png"
+    },
+    {
+      "name": "Skull Queen",
+      "price": 2809,
+      "img": "skull_queen.png"
+    },
+    {
+      "name": "Phoenix",
+      "price": 4429,
+      "img": "phoenix.png"
+    },
+    {
+      "name": "Black Witch",
+      "price": 8229,
+      "img": "black_witch.png"
+    },
+    {
+      "name": "Necromancer",
+      "price": 2539,
+      "img": "necromancer.png"
+    }
+  ]
+}
